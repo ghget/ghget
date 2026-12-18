@@ -18,6 +18,10 @@
 
 ## Installation
 
+```bash
+curl -fsSL https://ghget.github.io/install.sh | bash
+```
+
 ### Build from Source
 
 ```bash
